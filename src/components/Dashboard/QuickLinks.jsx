@@ -21,16 +21,20 @@ const QuickLinks = () => {
   ];
 
   return (
-    <div className="w-[379px] h-[236px] bg-white rounded shadow p-4 mt-4">
-      <h2 className="text-base font-bold mb-4">Quick Links</h2>
-      <div className="grid grid-cols-3 gap-4">
+    <div className="w-[379px] h-[236px] bg-white rounded shadow  ">
+      <div className="p-4 border-b border-[#F2F2F2]">
+        <h2 className="text-base font-bold font-nunito ">
+          Quick Links
+        </h2>
+      </div>
+      <div className="grid grid-cols-3 gap-3 p-3">
         {linksData.map((link, index) => (
           <div
             key={index}
             className={`flex flex-col items-center justify-center p-2 rounded ${link.bgColor}`}
           >
             <img src={link.icon} alt={link.label} className=" mb-2" />
-            <p className="text-sm font-medium">{link.label}</p>
+            <p className="text-xs font-semibold font-nunito">{link.label}</p>
           </div>
         ))}
       </div>
